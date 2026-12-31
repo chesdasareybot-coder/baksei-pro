@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>2850</integer>
+    <key>capHeight</key>
+    <integer>1462</integer>
+    <key>copyright</key>
+    <string>Copyright 2020 The Moul Project Authors. Modified 2026 as Baksei Pro by Sophearith Put.</string>
+    <key>descender</key>
+    <integer>-1500</integer>
+    <key>familyName</key>
+    <string>Baksei Pro</string>
+    <key>openTypeNameDesigner</key>
+    <string>Sophearith Put</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Sophearith Put</string>
+    <key>styleName</key>
+    <string>Regular</string>
+    <key>unitsPerEm</key>
+    <integer>2048</integer>
+    <key>xHeight</key>
+    <integer>1098</integer>
+  </dict>
+</plist>
