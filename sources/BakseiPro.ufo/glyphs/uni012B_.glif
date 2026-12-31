@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni012B" format="2">
+  <advance width="1178"/>
+  <unicode hex="012B"/>
+  <outline>
+    <component base="i"/>
+    <component base="macron" xOffset="478" yOffset="1742"/>
+  </outline>
+</glyph>
