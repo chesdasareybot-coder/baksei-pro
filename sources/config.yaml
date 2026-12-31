@@ -1,0 +1,8 @@
+sources:
+  - BakseiPro.ufo
+familyName: Baksei Pro
+outputDir: ../fonts
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildTTF: true
